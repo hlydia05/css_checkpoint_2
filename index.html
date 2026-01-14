@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <title>Docplanner Group</title>
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <header>
+      <nav>
+        <a class="logo" href="#">
+          <img src="./images/logos/FullLogo.png" alt="Docplanner Group" />
+        </a>
+        <ul class="nav-links">
+          <li><a id="about-btn" href="./index.html">About US</a></li>
+          <li><a href="https://www.docplanner.com/career">Career</a></li>
+          <li>
+            <div class="dep-dropdown">
+              <a class="dep-dropbtn" href="#">Departments</a>
+              <div class="dep-dropdown-content">
+                <a href="#">Marketing & PR</a>
+                <a href="#">Customer Success & Sales</a>
+                <a href="#">IT, Product, Data</a>
+                <a href="#">Finance & Administration</a>
+                <a href="#">HR & more</a>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Section 1 -->
+      <section class="section1">
+        <img
+          id="section1-logo"
+          src="./images/logos/logo.png"
+          alt="Docplanner Logo"
+        />
+        <p id="section1-title">Helping people live longer, healthier lives</p>
+        <div class="section1-content">
+          <div class="content1">
+            <p>
+              Docplanner is creating a healthcare ecosystem that seamlessly connects patients with doctors while integrating smart tools to provide quicker, more precise diagnoses and treatments, with the goal of supporting 1 billion patient visits annually within the next decade.
+            </p>
+          </div>
+          <div class="content2">
+            <p>
+              We also help doctors to better manage their practice and build their online reputation. With our integrated end-to-end solution, doctors are able not only to improve their online presence, but also to devote their time to what really matters: their patients.
+Please check the <a href="https://www.trust.docplanner.com/">2025 Docplanner Trust and Transparency Report</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2 -->
+      <section class="section2">
+        <!-- Patients card -->
+        <div class="service-card patients">
+          <div>
+            <img src="./images/icons/icon-patients.svg" alt="Patients icon" />
+            <h3>For patients</h3>
+            <p>Find a doctor, book a visit and solve any health-related doubt</p>
+          </div>
+          <div>
+          <!-- the problem is that I'm supposed to give a label to the select but I didn't because I'm trying to make it look like the real DocPlanner page -->
+            <select name="country-patient">
+              <option>Choose country</option>
+              <option value="argentina">Argentina</option>
+              <option value="brazil">Brazil</option>
+              <option value="chile">Chile</option>
+              <option value="colombia">Colombia</option>
+              <option value="czech">Czech Republic</option>
+              <option value="germany">Germany</option>
+              <option value="italy">Italy</option>
+              <option value="mexico">Mexico</option>
+              <option value="peru">Peru</option>
+              <option value="poland">Poland</option>
+              <option value="portugal">Portugal</option>
+              <option value="spain">Spain</option>
+              <option value="turkey">Turkey</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Doctors card -->
+        <div class="service-card doctors">
+          <div>
+            <img src="./images/icons/icon-doctors.svg" alt="Doctors icon" />
+            <h3>For doctors</h3>
+            <p>Save time managing visits and cut no-shows by half</p>
+          </div>
+          <div>
+            <select name="country-doctor">
+              <option>Choose country</option>
+              <option value="argentina">Argentina</option>
+              <option value="brazil">Brazil</option>
+              <option value="chile">Chile</option>
+              <option value="colombia">Colombia</option>
+              <option value="czech">Czech Republic</option>
+              <option value="germany">Germany</option>
+              <option value="italy">Italy</option>
+              <option value="mexico">Mexico</option>
+              <option value="peru">Peru</option>
+              <option value="poland">Poland</option>
+              <option value="portugal">Portugal</option>
+              <option value="spain">Spain</option>
+              <option value="turkey">Turkey</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Clinics card -->
+        <div class="service-card clinics">
+          <div>
+            <img src="./images/icons/icon-clinics.svg" alt="Clinics icon" />
+            <h3>For clinics</h3>
+            <p>Deliver an exceptional patient experience in your clinic</p>
+          </div>
+          <div>
+            <select name="clinic-size-small">
+              <option>2 to 20 specialists</option>
+              <option value="brazil">Brazil</option>
+              <option value="czech">Czech Republic</option>
+              <option value="italy">Italy</option>
+              <option value="mexico">Mexico</option>
+              <option value="poland">Poland</option>
+              <option value="spain">Spain</option>
+              <option value="turkey">Turkey</option>
+            </select>
+            <select name="clinic-size-large">
+              <option>More than 20 specialists</option>
+              <option value="brazil">Brazil</option>
+              <option value="italy">Italy</option>
+              <option value="mexico">Mexico</option>
+              <option value="poland">Poland</option>
+              <option value="spain">Spain</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3 -->
+      <section class="section3">
+        <div class="section3-container">
+          <div class="section3-title">
+            <p>We are a global<br />company<br />with local culture</p>
+          </div>
+          <div class="section3-logos">
+            <img src="./images/logos/znanylekarz.png" alt="Znany Lekarz" />
+            <img src="./images/logos/Doctoralia.png" alt="Doctoralia" />
+            <img src="./images/logos/MioDottore.png" alt="MioDottore" />
+            <img src="./images/logos/doktortakvimi.png" alt="Doktor Takvimi" />
+            <img src="./images/logos/Znamylekar.jpg" alt="Znamy Lekar" />
+            <img src="./images/logos/logo-jameda.svg" alt="Jameda" />
+            <img src="./images/logos/logo-tuotempo.svg" alt="TuoTempo" />
+            <img src="./images/logos/logo-gipo-primary.svg" alt="Gipo" />
+            <img src="./images/logos/logo-clinicloud.svg" alt="CliniCloud" />
+            <img src="./images/logos/logo-feegow.svg" alt="Feegow" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4 -->
+       <section class="section4">
+        <div class="section4-header">
+          <h2>The world's biggest</br> healthcare platform</h2>
+          <p>We work from 9 offices all over the world, bringing Docplanner</br> Group to life in 13 countries.</p>
+          <img src="./images/logos/logocropped.png" alt="background logo"/>
+        </div>
+        <div class="section4-stats">
+          <div class="left-cards">
+            <div class="card leader-card">
+              <img src="./images/icons/flag.png" alt="Flag icon" />
+              <h3>Leader in 13 countries</h3>
+              <p>Poland, Brazil, Mexico, Spain, Italy, Germany, Turkey, Colombia, Czech Republic, Portugal, Argentina, Peru and Chile</p>
+            </div>
+            <div class="card patient-card">
+              <img src="./images/icons/patients.png" alt="Patients icon" />
+              <p>visit our websites each month</p>
+            </div>
+          </div>
+          <div class="right-cards">
+            <div class="card appointment-card">
+              <img src="./images/icons/visits.png" alt="Visits icon" />
+              <h3>15,000,000 appointments</h3>
+              <p>booked last month</p>
+            </div>
+            <div class="card doctor-card">
+              <img src="./images/icons/doctors.png" alt="Doctors icon" />
+              <h3>210,000 active doctors</h3>
+              <p>trust our solutions</p>
+            </div>
+          </div>
+        </div>
+       </section>
+
+      <!-- Section 5 -->
+      <section class="section5">
+        <h3>Improve the lives of millions.<br />Change yours forever.</h3>
+        <p>
+          More than 2800 team mates share our same vision, goals and passion.<br />
+          With offices in Warsaw, Barcelona, Munich, Istanbul, Rome, Rio, Bologna,<br />
+          Mexico City and Curitiba, our search for great talent never stops.
+        </p>
+      </section>
+
+      <!-- Section 6 -->
+      <section class="section6">
+        <div class="offices-grid">
+          <!-- Office card: Warsaw -->
+          <div class="office-card">
+            <img src="./images/countries/warsaw.png" alt="Warsaw" />
+            <div class="office-info">
+              <p>Warsaw</p>
+              <button>SEE OPENINGS</button>
+            </div>
+          </div>
+          <!-- Office card: Barcelona -->
+          <div class="office-card">
+            <img src="./images/countries/barcelona.png" alt="Barcelona" />
+            <div class="office-info">
+              <p>Barcelona</p>
+              <button>SEE OPENINGS</button>
+            </div>
+          </div>
+          <!-- Office card: Munich -->
+          <div class="office-card">
+            <img src="./images/countries/munich.png" alt="Munich" />
+            <div class="office-info">
+              <p>Munich</p>
+              <button>SEE OPENINGS</button>
+            </div>
+          </div>
+          <!-- Office card: Istanbul -->
+          <div class="office-card">
+            <img src="./images/countries/istanbul.png" alt="Istanbul" />
+            <div class="office-info">
+              <p>Istanbul</p>
+              <button>SEE OPENINGS</button>
+            </div>
+          </div>
+          <!-- Office card: Rome -->
+          <div class="office-card">
+            <img src="./images/countries/rome.png" alt="Rome" />
+            <div class="office-info">
+              <p>Rome</p>
+              <button>SEE OPENINGS</button>
+            </div>
+          </div>
+          <!-- Office card: Bologna -->
+          <div class="office-card">
+            <img src="./images/countries/bologna.png" alt="Bologna" />
+            <div class="office-info">
+              <p>Bologna</p>
+              <button>SEE OPENINGS</button>
+            </div>
+          </div>
+          <!-- Office card: Curitiba -->
+          <div class="office-card">
+            <img src="./images/countries/curitiba.png" alt="Curitiba" />
+            <div class="office-info">
+              <p>Curitiba</p>
+              <button>SEE OPENINGS</button>
+            </div>
+          </div>
+          <!-- Office card: Rio de Janeiro -->
+          <div class="office-card">
+            <img src="./images/countries/rio-janeiro.png" alt="Rio de Janeiro" />
+            <div class="office-info">
+              <p>Rio De Janeiro</p>
+              <button>SEE OPENINGS</button>
+            </div>
+          </div>
+          <!-- Office card: Mexico City -->
+          <div class="office-card">
+            <img src="./images/countries/mexico-city.png" alt="Mexico City" />
+            <div class="office-info">
+              <p>Mexico City</p>
+              <button>SEE OPENINGS</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7: Call to Action -->
+      <section class="section7">
+        <h1>Sounds interesting? Join us now!</h1>
+        <button>SEE ALL CURRENT OPENINGS</button>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        We are leaders in 13 countries:
+        <a href="#">Poland</a>,
+        <a href="#">Turkey</a>,
+        <a href="#">Spain</a>,
+        <a href="#">Italy</a>,
+        <a href="#">Germany</a>,
+        <a href="#">Czech Republic</a>,
+        <a href="#">Portugal</a>,
+        <a href="#">Mexico</a>,
+        <a href="#">Colombia</a>,
+        <a href="#">Brazil</a>,
+        <a href="#">Argentina</a>,
+        <a href="#">Peru</a>
+        and
+        <a href="#">Chile</a>
+        <p>
+          This site uses cookies to deliver services in accordance with this Privacy Policy. 
+          You can specify the conditions for storing or accessing cookies on your browser.
+          <br />www.docplanner.com © 2025
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
